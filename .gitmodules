@@ -1,0 +1,8 @@
+[submodule "baocut"]
+	path = baocut
+	url = https://github.com/jimliu/baocut.git
+	branch = main
+[submodule "social-auto-upload"]
+	path = social-auto-upload
+	url = https://github.com/dreammis/social-auto-upload.git
+	branch = main
